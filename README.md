@@ -1,5 +1,8 @@
 # RecompLauncher SDK
 
+> [!IMPORTANT]
+> **This repo has moved and is no longer updated.** The guide is at [recomplauncher.com/sdk](https://recomplauncher.com/sdk) and the JSON schema at [recomplauncher.com/schema/recomplauncher.json](https://recomplauncher.com/schema/recomplauncher.json). Both follow the launcher's own docs. The copies here are old: the schema refuses newer fields, such as `handles_discord_presence`. If your project checks its `recomplauncher.json` against the schema in this repo, use the address above instead.
+
 [RecompLauncher](https://recomplauncher.com) installs PC recomps from their developers' own GitHub releases and keeps them up to date. With the SDK, your recomp can also set itself up from the player's own copy of the game, show its settings on the game's page, and report achievements. Your recomp itself doesn't have to change.
 
 | | What players get | What you add |
